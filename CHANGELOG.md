@@ -3,6 +3,11 @@
 All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.0.1] - 2026-12-25
+
+### Fixed
+- Startup banner no longer prints a duplicated v in the version (vv1.0.0).
+
 ## [1.0.0] - 2026-09-07
 
 First tagged release. Restructures the project and adds protocol analysis,
