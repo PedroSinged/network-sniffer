@@ -2,7 +2,7 @@
 
 > Real-time network packet capture and analysis, written in Go.
 
-![status](https://img.shields.io/badge/version-1.0.0-blue)
+![status](https://img.shields.io/badge/version-1.0.1-blue)
 ![language](https://img.shields.io/badge/go-1.23%2B-00ADD8)
 ![license](https://img.shields.io/badge/license-MIT-green)
 [![Build Status](https://github.com/PedroSinged/network-sniffer/actions/workflows/ci.yml/badge.svg)](https://github.com/PedroSinged/network-sniffer/actions/workflows/ci.yml)
